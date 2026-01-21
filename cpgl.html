@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Great Lakes Think Tank</title>
+ <meta name="description" content="Great Lakes Think Tank – Advancing peace, governance, and development in Africa’s Great Lakes region." />
+ <style>
+ :root {
+ --primary: #0b3b88; /* deep lake blue */
+ --primary-light: #2563eb; /* brighter blue */
+ --accent: #facc15; /* golden accent */
+ --bg: #f1f5f9; /* soft light grey-blue */
+ --text: #0f172a;
+ --muted: #6b7280;
+ --white: #ffffff;
+ --border: #e5e7eb;
+ --shadow-soft: 0 14px 35px rgba(15, 23, 42, 0.12);
+ --radius-lg: 18px;
+ --radius-xl: 26px;
+ --max-width: 1120px;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.video-wrapper {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.video-caption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+.multimedia-gallery img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease;
+}
+
+.multimedia-gallery img:hover {
+  transform: scale(1.05);
+}
+ }
+
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-image: url('https://wallpapers.com/images/hd/blue-gray-1920-x-1080-background-dvo0txnp0cvh1tbk.jpg'); /* Soft blue-grey – my top pick */
+    /* Alternatives:
+       url('https://www.shutterstock.com/image-photo/soft-blue-green-gradient-background-600nw-2649841079.jpg'); /* Calm blue-green water feel */
+       url('https://www.shutterstock.com/image-vector/light-blue-gray-gradient-smooth-600nw-2547870007.jpg'); /* Light and modern */
+       url('https://www.shutterstock.com/image-vector/deep-blue-abstract-background-gradient-260nw-2559474629.jpg'); /* Deeper tranquil blue */
+    */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.6;
+}
+ a {
+ color: inherit;
+ text-decoration: none;
+ }
+
+ img {
+ max-width: 100%;
+ display: block;
+ }
+ .page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.08); /* Very light dark tint – reduces visual noise */
+}
+ .wrap {
+ width: 100%;
+ max-width: var(--max-width);
+ margin: 0 auto;
+ padding: 0 1.25rem;
+ }
+
+ /* Header & Nav */
+
+ header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    backdrop-filter: blur(24px); /* Stronger blur for soft frosted-glass effect */
+    background: rgba(248, 250, 252, 0.55); /* Very soft, transparent light background – lets map show through gently */
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+/* Larger brand title and subtitle */
+.brand-title {
+    font-weight: 700;
+    font-size: 1.35rem; /* Increased from 1.05rem */
+    letter-spacing: 0.02em;
+}
+
+.brand-subtitle {
+    font-size: 0.95rem; /* Increased from 0.78rem */
+    color: var(--muted);
+}
+
+/* Larger desktop nav links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* Slightly more spacing for bigger text */
+    font-size: 1.05rem; /* Increased from 0.92rem */
+}
+
+.nav-links a {
+    padding: 0.35rem 0;
+    position: relative;
+    color: #1e293b; /* Darker for better contrast on light transparent bg */
+}
+
+/* Optional: Slight text shadow for extra pop if needed */
+.brand-title,
+.brand-subtitle,
+.nav-links a {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+
+ .nav {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 0.85rem 0;
+ }
+
+ .brand {
+ display: flex;
+ align-items: center;
+ gap: 0.6rem;
+ }
+
+ .brand-logo {
+ width: 36px;
+ height: 36px;
+ border-radius: 40%;
+ background: conic-gradient(from 180deg, #0f766e, #0c3c5d, #1d4ed8, #0f766e);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ color: var(--white);
+ font-weight: 700;
+ font-size: 0.9rem;
+ box-shadow: 0 10px 25px rgba(15, 23, 42, 0.35);
+ }
+
+ .brand-text {
+ display: flex;
+ flex-direction: column;
+ }
+
+ .brand-title {
+ font-weight: 700;
+ font-size: 1.05rem;
+ letter-spacing: 0.02em;
+ }
+
+ .brand-subtitle {
+ font-size: 0.78rem;
+ color: var(--muted);
+ }
+
+ /* Desktop nav links */
+ .nav-links {
+ display: flex;
+ align-items: center;
+ gap: 1.25rem;
+ font-size: 0.92rem;
+ }
+
+ .nav-links a {
+ padding: 0.25rem 0;
+ position: relative;
+ color: #334155;
+ }
+
+ .nav-links a::after {
+ content: "";
+ position: absolute;
+ left: 0;
+ bottom: -3px;
+ width: 0;
+ height: 2px;
+ border-radius: 999px;
+ background: linear-gradient(to right, #38bdf8, #f97316);
+ transition: width 0.22s ease;
+ }
+
+ .nav-links a:hover::after {
+ width: 100%;
+ }
+
+ .lang-pill {
+ padding: 0.2rem 0.6rem;
+ border-radius: 999px;
+ border: 1px solid rgba(148, 163, 184, 0.7);
+ font-size: 0.78rem;
+ color: #475569;
+ display: flex;
+ gap: 0.25rem;
+ align-items: center;
+ background: rgba(255, 255, 255, 0.7);
+ }
+
+ /* Mobile nav toggle */
+
+ #nav-toggle {
+ display: none;
+ }
+
+ .nav-toggle-label {
+ display: none;
+ cursor: pointer;
+ padding: 0.3rem;
+ }
+
+ .nav-toggle-icon {
+ width: 22px;
+ height: 2px;
+ background: #0f172a;
+ border-radius: 999px;
+ position: relative;
+ }
+
+ .nav-toggle-icon::before,
+ .nav-toggle-icon::after {
+ content: "";
+ position: absolute;
+ width: 22px;
+ height: 2px;
+ background: #0f172a;
+ border-radius: 999px;
+ left: 0;
+ transition: transform 0.2s ease, opacity 0.2s ease, top 0.2s ease, bottom 0.2s ease;
+ }
+
+ .nav-toggle-icon::before {
+ top: -6px;
+ }
+
+ .nav-toggle-icon::after {
+ bottom: -6px;
+ }
+
+ /* Mobile menu hidden by default */
+ .nav-menu-mobile {
+ display: none;
+ padding-bottom: 0.75rem;
+ }
+
+ .nav-menu-mobile ul {
+ list-style: none;
+ display: flex;
+ flex-direction: column;
+ gap: 0.4rem;
+ margin-top: 0.5rem;
+ font-size: 0.95rem;
+ }
+
+ .nav-menu-mobile a {
+ padding: 0.3rem 0;
+ color: #111827;
+ }
+
+ /* Toggle animation */
+ #nav-toggle:checked + label .nav-toggle-icon {
+ background: transparent;
+ }
+
+ #nav-toggle:checked + label .nav-toggle-icon::before {
+ top: 0;
+ transform: rotate(45deg);
+ }
+
+ #nav-toggle:checked + label .nav-toggle-icon::after {
+ bottom: 0;
+ transform: rotate(-45deg);
+ }
+
+ #nav-toggle:checked ~ .nav-menu-mobile {
+ display: block;
+ }
+
+ /* Hero */
+
+ .hero {
+    padding: 2.4rem 0 3rem;
+    background-image: url('https://thumbs.dreamstime.com/b/lake-kivu-lake-kivu-one-largest-african-great-lakes-rwanda-146902674.jpg'); /* Scenic Lake Kivu */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Optional subtle overlay for text readability */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.25); /* Light dark tint */
+    pointer-events: none;
+}
+<section class="multimedia-gallery" id="multimedia">
+  <div class="wrap">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Multimedia • Multimédia</div>
+        <h2 class="section-title">Videos of the Great Lakes Region • Vidéos de la région des Grands Lacs</h2>
+      </div>
+    </div>
+    <div class="grid-3 video-grid">
+      <div class="video-wrapper">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/ZA40k4XHfHs" title="The Lakes Of The Great Rift Valley" frameborder="0" allowfullscreen></iframe>
+        <p class="video-caption">The Lakes Of The Great Rift Valley – East Africa</p>
+      </div>
+      <div class="video-wrapper">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/0LMGKMpoews" title="Virunga National Park" frameborder="0" allowfullscreen></iframe>
+        <p class="video-caption">Volcanoes & Gorillas in Virunga (DRC)</p>
+      </div>
+      <div class="video-wrapper">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/bfqymcyN45U" title="Lake Victoria Documentary" frameborder="0" allowfullscreen></iframe>
+        <p class="video-caption">Untamed Nile – Lake Victoria Wildlife</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="multimedia-gallery">
+  <div class="wrap">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Multimedia • Multimédia</div>
+        <h2 class="section-title">Visuals of the Great Lakes Region • Visuels de la région des Grands Lacs</h2>
+      </div>
+    </div>
+    <div class="grid-3">
+      <img src="https://thumbs.dreamstime.com/b/lake-kivu-lake-kivu-one-largest-african-great-lakes-rwanda-146902674.jpg" alt="Lake Kivu landscape" />
+      <img src="https://previews.123rf.com/images/magicbones/magicbones1905/magicbones190500029/123323557-lake-kivu-one-of-the-largest-of-the-african-great-lakes-in-rwanda.jpg" alt="Tranquil Great Lakes view" />
+      <img src="https://thumbs.dreamstime.com/b/birdseye-view-east-african-great-rift-valley-stunning-drone-photography-reveals-geological-wonders-soar-above-379643530.jpg" alt="Aerial Rift Valley" />
+    </div>
+  </div>
+</section>
+
+ .eyebrow {
+ display: inline-flex;
+ align-items: center;
+ gap: 0.35rem;
+ padding: 0.15rem 0.65rem;
+ border-radius: 999px;
+ font-size: 0.78rem;
+ border: 1px solid rgba(148, 163, 184, 0.6);
+ background: rgba(255, 255, 255, 0.9);
+ color: #4b5563;
+ margin-bottom: 0.8rem;
+ }
+
+ .eyebrow-dot {
+ width: 7px;
+ height: 7px;
+ border-radius: 999px;
+ background: radial-gradient(circle at 30% 20%, #fbbf24, #dc2626);
+ }
+
+ .hero-title {
+ font-size: clamp(2.1rem, 3.1vw, 2.8rem);
+ font-weight: 800;
+ letter-spacing: -0.03em;
+ color: #020617;
+ margin-bottom: 0.6rem;
+ }
+
+ .hero-title span {
+ background: linear-gradient(to right, #0f766e, #1d4ed8);
+ -webkit-background-clip: text;
+ color: transparent;
+ }
+
+ .hero-sub {
+ font-size: 0.98rem;
+ color: #4b5563;
+ max-width: 34rem;
+ margin-bottom: 1rem;
+ }
+
+ .hero-sub-fr {
+ font-size: 0.9rem;
+ color: #6b7280;
+ max-width: 34rem;
+ margin-bottom: 1.4rem;
+ }
+
+ .hero-actions {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.7rem;
+ margin-bottom: 1.3rem;
+ }
+
+ .btn {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ padding: 0.55rem 1.1rem;
+ border-radius: 999px;
+ font-size: 0.9rem;
+ border: none;
+ cursor: pointer;
+ transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+ text-decoration: none;
+ }
+
+ .btn-primary {
+ background: linear-gradient(135deg, #0c3c5d, #1d4ed8);
+ color: var(--white);
+ box-shadow: 0 14px 30px rgba(15, 23, 42, 0.35);
+ }
+
+ .btn-primary:hover {
+ transform: translateY(-1px);
+ box-shadow: 0 18px 40px rgba(15, 23, 42, 0.45);
+ }
+
+ .btn-ghost {
+ background: rgba(255, 255, 255, 0.95);
+ border: 1px solid rgba(148, 163, 184, 0.9);
+ color: #1e293b;
+ }
+
+ .btn-ghost:hover {
+ background: #e5edff;
+ }
+
+ .hero-meta {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 1.4rem;
+ font-size: 0.8rem;
+ color: #6b7280;
+ margin-top: 0.4rem;
+ }
+
+ .hero-meta span strong {
+ font-weight: 600;
+ color: #111827;
+ }
+
+ /* Hero card (right) */
+
+ .hero-card {
+ background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.14), rgba(15, 23, 42, 0.93));
+ border-radius: var(--radius-xl);
+ padding: 1.4rem 1.5rem;
+ color: var(--white);
+ box-shadow: var(--shadow-soft);
+ position: relative;
+ overflow: hidden;
+ }
+
+ .hero-card::after {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: radial-gradient(circle at 120% -10%, rgba(244, 244, 245, 0.18), transparent 55%);
+ pointer-events: none;
+ }
+
+ .hero-card-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 0.8rem;
+ position: relative;
+ z-index: 1;
+ }
+
+ .hero-card-title {
+ font-size: 0.88rem;
+ text-transform: uppercase;
+ letter-spacing: 0.12em;
+ color: #e5e7eb;
+ }
+
+ .hero-chip {
+ font-size: 0.72rem;
+ padding: 0.18rem 0.6rem;
+ border-radius: 999px;
+ border: 1px solid rgba(203, 213, 225, 0.8);
+ background: rgba(15, 23, 42, 0.68);
+ }
+
+ .hero-card-body {
+ position: relative;
+ z-index: 1;
+ }
+
+ .pill-row {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 0.4rem;
+ margin-bottom: 0.9rem;
+ }
+
+ .pill {
+ font-size: 0.7rem;
+ padding: 0.24rem 0.6rem;
+ border-radius: 999px;
+ border: 1px solid rgba(148, 163, 184, 0.7);
+ background: rgba(15, 23, 42, 0.8);
+ }
+
+ .hero-card-text {
+ font-size: 0.85rem;
+ color: #e5e7eb;
+ margin-bottom: 0.85rem;
+ }
+
+ .hero-divider {
+ height: 1px;
+ background: linear-gradient(to right, transparent, rgba(148, 163, 184, 0.8), transparent);
+ margin: 0.8rem 0;
+ }
+
+ .mini-grid {
+ display: grid;
+ grid-template-columns: repeat(2, minmax(0, 1fr));
+ gap: 0.75rem;
+ font-size: 0.78rem;
+ }
+
+ .mini-label {
+ font-size: 0.72rem;
+ text-transform: uppercase;
+ letter-spacing: 0.08em;
+ color: #cbd5f5;
+ margin-bottom: 0.2rem;
+ }
+
+ .mini-value {
+ font-weight: 600;
+ }
+
+ /* Sections */
+
+ section {
+ padding: 1.8rem 0 0.4rem;
+ }
+
+ .section-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-end;
+ margin-bottom: 1.1rem;
+ }
+
+ .section-title {
+ font-size: 1.35rem;
+ font-weight: 700;
+ letter-spacing: -0.02em;
+ color: #020617;
+ }
+
+ .section-sub {
+ font-size: 0.9rem;
+ color: #6b7280;
+ }
+
+ .section-kicker {
+ font-size: 0.76rem;
+ text-transform: uppercase;
+ letter-spacing: 0.13em;
+ color: #6b7280;
+ margin-bottom: 0.1rem;
+ }
+
+ /* Focus cards */
+
+ .grid-3 {
+ display: grid;
+ grid-template-columns: repeat(3, minmax(0, 1fr));
+ gap: 1rem;
+ }
+
+ .card {
+ background: rgba(255, 255, 255, 0.96);
+ border-radius: var(--radius-lg);
+ padding: 0.9rem 1rem;
+ border: 1px solid rgba(226, 232, 240, 0.95);
+ box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+ display: flex;
+ flex-direction: column;
+ gap: 0.35rem;
+ }
+
+ .card-title {
+ font-size: 0.98rem;
+ font-weight: 600;
+ color: #0f172a;
+ }
+
+ .card-title-fr {
+ font-size: 0.86rem;
+ color: #4b5563;
+ }
+
+ .card-body {
+ font-size: 0.86rem;
+ color: #6b7280;
+ }
+
+ /* Analysis list */
+
+ .grid-2 {
+ display: grid;
+ grid-template-columns: repeat(2, minmax(0, 1fr));
+ gap: 1rem;
+ }
+
+ .badge {
+ display: inline-flex;
+ align-items: center;
+ padding: 0.16rem 0.52rem;
+ border-radius: 999px;
+ border: 1px solid rgba(148, 163, 184, 0.8);
+ font-size: 0.72rem;
+ color: #4b5563;
+ gap: 0.3rem;
+ }
+
+ .badge-dot {
+ width: 6px;
+ height: 6px;
+ border-radius: 999px;
+ background: #22c55e;
+ }
+
+ .analysis-title {
+ font-size: 1rem;
+ font-weight: 600;
+ color: #111827;
+ margin-top: 0.3rem;
+ margin-bottom: 0.1rem;
+ }
+
+ .analysis-title-fr {
+ font-size: 0.9rem;
+ color: #374151;
+ margin-bottom: 0.35rem;
+ }
+
+ .analysis-excerpt {
+ font-size: 0.86rem;
+ color: #6b7280;
+ }
+
+ /* Split section (About / Work with us) */
+
+ .split {
+ display: grid;
+ grid-template-columns: minmax(0, 3fr) minmax(0, 2.1fr);
+ gap: 1.3rem;
+ }
+
+ .panel {
+ background: rgba(255, 255, 255, 0.96);
+ border-radius: var(--radius-lg);
+ padding: 1rem 1.1rem;
+ border: 1px solid var(--border);
+ box-shadow: 0 10px 22px rgba(15, 23, 42, 0.05);
+ }
+
+ .panel h3 {
+ font-size: 1.05rem;
+ font-weight: 600;
+ margin-bottom: 0.25rem;
+ color: #020617;
+ }
+
+ .panel h4 {
+ font-size: 0.9rem;
+ font-weight: 500;
+ margin-bottom: 0.5rem;
+ color: #111827;
+ }
+
+ .panel p {
+ font-size: 0.88rem;
+ color: #4b5563;
+ margin-bottom: 0.4rem;
+ }
+
+ .panel ul {
+ padding-left: 1rem;
+ margin-top: 0.25rem;
+ font-size: 0.86rem;
+ color: #4b5563;
+ }
+
+ .panel ul li {
+ margin-bottom: 0.25rem;
+ }
+
+ /* Contact & footer */
+
+ .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.contact-form label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  border-radius: 12px;
+  border: 1px solid rgba(203, 213, 225, 0.6);
+  background: rgba(255, 255, 255, 0.95);
+  font-size: 0.92rem;
+  color: #0f172a;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.contact-form button {
+  margin-top: 0.5rem;
+  align-self: flex-start;
+}
+
+ </style>
+</head>
+<body>
+<div class="page">
+ <!-- HEADER -->
+ <header>
+ <div class="wrap">
+ <nav class="nav" aria-label="Main navigation">
+ <div class="brand">
+ <div class="brand-logo" aria-hidden="true">GL</div>
+ <div class="brand-text">
+ <div class="brand-title">Great Lakes Think Tank</div>
+ <div class="brand-subtitle">Peace, Development, News</div>
+ </div>
+ </div>
+ 
+ <!-- Desktop nav -->
+ <div class="nav-links" aria-label="Primary">
+ <a href="#top">Home</a>
+ <a href="#focus">Focus</a>
+ <a href="#analysis">Analysis</a>
+ <a href="#about">About</a>
+ <a href="#contact">Contact</a>
+ <div class="lang-pill" aria-label="Languages">
+ EN / FR
+ </div>
+ </div>
+
+ <!-- Mobile nav toggle -->
+ <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu" />
+ <label class="nav-toggle-label" for="nav-toggle">
+ <div class="nav-toggle-icon"></div>
+ </label>
+ </nav>
+
+ <!-- Mobile menu -->
+ <div class="nav-menu-mobile" aria-label="Mobile navigation">
+ <ul>
+ <li><a href="#top" onclick="document.getElementById('nav-toggle').checked=false;">Home / Accueil</a></li>
+ <li><a href="#focus" onclick="document.getElementById('nav-toggle').checked=false;">Focus</a></li>
+ <li><a href="#analysis" onclick="document.getElementById('nav-toggle').checked=false;">Analysis / Analyses</a></li>
+ <li><a href="#about" onclick="document.getElementById('nav-toggle').checked=false;">About / À propos</a></li>
+ <li><a href="#contact" onclick="document.getElementById('nav-toggle').checked=false;">Contact</a></li>
+ </ul>
+ </div>
+ </div>
+ </header>
+
+ <!-- MAIN CONTENT -->
+ <main id="top">
+ <!-- HERO -->
+ <section class="hero">
+ <div class="wrap">
+ <div class="hero-grid">
+ <div>
+ <div class="eyebrow">
+ <span class="eyebrow-dot"></span>
+ Great Lakes Region • Région des Grands Lacs
+ </div>
+ <h1 class="hero-title">
+ Building <span>peace, governance, and development</span>.
+ </h1>
+ <p class="hero-sub">
+ Independent analysis, policy research, and advocacy focused on the
+ Democratic Republic of the Congo and its neighbours in Africa’s Great Lakes region.
+ </p>
+ <p class="hero-sub-fr">
+ Analyse indépendante, recherche et plaidoyer sur la paix, la gouvernance et le développement,
+ avec un accent particulier sur la République démocratique du Congo et ses pays voisins.
+ </p>
+ <div class="hero-actions">
+ <a href="#analysis" class="btn btn-primary">Read latest analysis • Lire nos analyses</a>
+ <a href="#briefs" class="btn btn-ghost">Download policy briefs • Notes de politique</a>
+ </div>
+ <div class="hero-meta" aria-label="Key themes">
+ <span><strong>Key themes:</strong> Peace &amp; security, news, infrastructure, SDGs</span>
+ <span><strong>Sujets clés :</strong> Paix &amp; sécurité, actualités, infrastructures, ODD</span>
+ </div>
+ </div>
+
+ <aside class="hero-card" aria-label="Snapshot of our work">
+ <div class="hero-card-header">
+ <div class="hero-card-title">Current focus • Focus actuel</div>
+ <div class="hero-chip">Independent • Indépendant</div>
+ </div>
+ <div class="hero-card-body">
+ <div class="pill-row">
+ <div class="pill">Eastern DRC • Est de la RDC</div>
+ <div class="pill">Regional diplomacy • Diplomatie régionale</div>
+ <div class="pill">UN &amp; SDGs</div>
+ </div>
+ <p class="hero-card-text">
+ We bridge academic research, field realities and lived experience to
+ support long-term peace and accountable institutions in the Great Lakes region.
+ </p>
+ <p class="hero-card-text">
+ Nous faisons le lien entre la recherche académique, la réalité du terrain et l’expérience vécue
+ pour soutenir la paix et des institutions responsables dans la région des Grands Lacs.
+ </p>
+ <div class="hero-divider"></div>
+ <div class="mini-grid">
+ <div>
+ <div class="mini-label">Focus area</div>
+ <div class="mini-value">Peace &amp; news</div>
+ <div class="mini-value" style="font-size: 0.72rem;">Paix &amp; actualités</div>
+ </div>
+ <div>
+ <div class="mini-label">Region</div>
+ <div class="mini-value">DRC, Rwanda, Burundi, Uganda</div>
+ <div class="mini-value" style="font-size: 0.72rem;">RDC, Rwanda, Burundi, Ouganda</div>
+ </div>
+ </div>
+ </div>
+ </aside>
+ </div>
+ </div>
+ </section>
+
+ <!-- FOCUS SECTION -->
+ <section id="focus">
+ <div class="wrap">
+ <div class="section-header">
+ <div>
+ <div class="section-kicker">Focus • Axes</div>
+ <h2 class="section-title">What we work on • Ce sur quoi nous travaillons</h2>
+ </div>
+ </div>
+
+ <div class="grid-3">
+ <article class="card">
+ <h3 class="card-title">Peace &amp; security in Eastern DRC</h3>
+ <h4 class="card-title-fr">Paix &amp; sécurité à l’Est de la RDC</h4>
+ <p class="card-body">
+ Mapping drivers of conflict, armed groups, and regional dynamics, and
+ highlighting pathways towards sustainable peace and protection of civilians.
+ </p>
+ <p class="card-body">
+ Analyse des dynamiques du conflit, des groupes armés et de la coopération régionale
+ afin de proposer des pistes de paix durable et de protection des populations civiles.
+ </p>
+ </article>
+
+ <article class="card">
+ <h3 class="card-title">News &amp; justice reforms</h3>
+ <h4 class="card-title-fr">Actualités &amp; réformes de la justice</h4>
+ <p class="card-body">
+ Examining institutions, accountability, and rule of law reforms, from
+ the justice sector to public administration and decentralisation.
+ </p>
+ <p class="card-body">
+ Étude des institutions, de la redevabilité et de l’État de droit, du secteur
+ de la justice à l’administration publique et à la décentralisation.
+ </p>
+ </article>
+
+ <article class="card">
+ <h3 class="card-title">Infrastructure &amp; development</h3>
+ <h4 class="card-title-fr">Infrastructures &amp; développement</h4>
+ <p class="card-body">
+ Analysing roads, energy, and connectivity projects as peace dividends
+ and as visible signs of state presence in neglected territories.
+ </p>
+ <p class="card-body">
+ Analyse des routes, de l’énergie et des projets de connectivité comme
+ dividendes de la paix et signes concrets de la présence de l’État dans les territoires délaissés.
+ </p>
+ </article>
+ </div>
+ </div>
+ </section>
+
+ <!-- ANALYSIS SECTION -->
+ <section id="analysis">
+ <div class="wrap">
+ <div class="section-header">
+ <div>
+ <div class="section-kicker">Analysis • Analyses</div>
+ <h2 class="section-title">Latest perspectives • Dernières perspectives</h2>
+ </div>
+ </div>
+
+ <div class="grid-2">
+ <article class="card">
+ <div class="badge">
+ <span class="badge-dot"></span>
+ Peace &amp; Security
+ </div>
+ <h3 class="analysis-title">After the peace agreement: What next for DRC–Rwanda relations?</h3>
+ <h4 class="analysis-title-fr">
+ Après l’accord de paix : quelles perspectives pour les relations RDC–Rwanda ?
+ </h4>
+ <p class="analysis-excerpt">
+ We explore possible scenarios, risks, and opportunities following the peace
+ agreement, and the conditions required for durable de-escalation in the region.
+ <br />
+ Nous examinons les scénarios possibles, les risques et les opportunités
+ après l’accord de paix, ainsi que les conditions nécessaires à une désescalade durable.
+ </p>
+ </article>
+
+ <article class="card">
+ <div class="badge">
+ <span class="badge-dot"></span>
+ News &amp; Justice
+ </div>
+ <h3 class="analysis-title">Justice and credibility: Rethinking judicial reforms in the DRC</h3>
+ <h4 class="analysis-title-fr">
+ Justice et crédibilité : repenser les réformes judiciaires en RDC
+ </h4>
+ <p class="analysis-excerpt">
+ This brief looks at how reforms in the justice sector can rebuild public
+ trust and strengthen the fight against impunity.
+ <br />
+ Cette note analyse comment les réformes du secteur de la justice peuvent
+ restaurer la confiance du public et renforcer la lutte contre l’impunité.
+ </p>
+ </article>
+ </div>
+ </div>
+ </section>
+
+ <!-- POLICY BRIEFS / ABOUT / CTA -->
+ <section id="briefs">
+ <div class="wrap">
+ <div class="section-header">
+ <div>
+ <div class="section-kicker">Policy briefs • Notes de politique</div>
+ <h2 class="section-title">Concise, accessible insights • Analyses concises et accessibles</h2>
+ </div>
+ </div>
+
+ <div class="split">
+ <!-- About panel -->
+ <article class="panel" id="about">
+ <h3>About Great Lakes Think Tank</h3>
+ <h4>À propos de Great Lakes Think Tank</h4>
+ <p>
+ Great Lakes Think Tank is an independent, non-partisan initiative that
+ produces evidence-based analysis on peace, development, and news
+ in Africa’s Great Lakes region.
+ </p>
+ <p>
+ Great Lakes Think Tank est une initiative indépendante et non partisane
+ qui produit des analyses fondées sur des données probantes sur la paix,
+ le développement et les actualités dans la région des Grands Lacs africains.
+ </p>
+ <p>
+ We translate complex UN and regional frameworks into clear language, helping
+ citizens, media, and decision-makers engage in informed public debate.
+ </p>
+ <p>
+ Nous traduisons les cadres complexes des Nations Unies et des organisations
+ régionales en un langage clair pour outiller les citoyen·ne·s, les médias
+ et les décideurs.
+ </p>
+ </article>
+
+ <!-- Work with us panel -->
+ <aside class="panel">
+ <h3>Work with us • Travailler avec nous</h3>
+ <p>
+ We collaborate with universities, media outlets, civil society, and international
+ organisations on:
+ </p>
+ <ul>
+ <li>Policy briefs and background papers / Notes de politique et documents de contexte</li>
+ <li>Training for journalists and civil society / Formations pour journalistes et OSC</li>
+ <li>Public events and expert panels / Événements publics et panels d’experts</li>
+ <li>Research partnerships / Partenariats de recherche</li>
+ </ul>
+ <p style="margin-top: 0.5rem;">
+ Contact us to discuss a project, invite a speaker, or request tailored analysis.
+ <br />
+ Contactez-nous pour discuter d’un projet, inviter un·e intervenant·e ou demander une analyse sur mesure.
+ </p>
+ </aside>
+ </div>
+
+ <!-- CONTACT -->
+ <div id="contact" class="contact-card" aria-label="Contact information">
+  <div>
+    <h3>Contact • Contact</h3>
+    <p>
+      For collaborations, media requests, or research partnerships, please get in touch.
+      <br />
+      Pour toute collaboration, demande média ou partenariat de recherche, écrivez-nous.
+    </p>
+
+    <!-- Contact Form -->
+    <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+      <label for="name">Name / Nom</label>
+      <input type="text" id="name" name="name" required placeholder="Your name / Votre nom">
+
+      <label for="email">Email / Courriel</label>
+      <input type="email" id="email" name="email" required placeholder="your@email.com">
+
+      <label for="subject">Subject / Sujet</label>
+      <input type="text" id="subject" name="subject" placeholder="Subject of your message / Sujet de votre message">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required placeholder="Your message here / Votre message ici"></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message • Envoyer</button>
+    </form>
+
+    <p class="contact-meta" style="margin-top: 1rem;">
+      Email (alternative) / Courriel (alternative) :
+      <strong>info@greatlakesthinktank.org</strong>
+    </p>
+  </div>
+
+  <div>
+    <h3>Stay informed • Rester informé·e</h3>
+    <p>
+      Coming soon: newsletter with short, bilingual updates on peace, development,
+      and news in the Great Lakes region.
+    </p>
+    <p>
+      À venir : un bulletin d’information bilingue avec des mises à jour
+      sur la paix, le développement et les actualités dans la région des Grands Lacs.
+    </p>
+  </div>
+</div>
+ </section>
+ </main>
+
+ <!-- FOOTER -->
+ <footer class="footer">
+ <span>© <span id="year"></span> Great Lakes Think Tank. All rights reserved.</span>
+ <span>Peace, Development, News • Paix, Développement, Actualités</span>
+ </footer>
+</div>
+
+<script>
+ // Set current year in footer
+ document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
